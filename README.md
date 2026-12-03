@@ -83,10 +83,10 @@ O diário de bordo, os prompts usados com a IA, os 50 casos de teste, os desafio
 
 | Papel | Integrante |
 | --- | --- |
-| Requisitos e liderança | Cley Coelho |
-| UX/UI | [nome] |
-| Desenvolvimento | [nome] |
-| DevOps e qualidade | [nome] |
+| Requisitos e liderança | Cleylson Coelho |
+| UX/UI | Rerisson |
+| Desenvolvimento | Cleylson Coelho |
+| DevOps e qualidade |  Cleylson Coelho + Rerisson |
 | IA e documentação | Alice Gomes |
 
 Apresentação e entrega: quinta-feira, 26/11/2026.
