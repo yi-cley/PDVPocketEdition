@@ -4,6 +4,9 @@ import { useState } from 'react';
 import { Kbd } from '../componentes/ui.jsx';
 import { emailDoLogin, mensagemErro, supabase } from '../lib/supabase.js';
 
+// Conta de demonstração, exposta de propósito para quem quiser testar o sistema.
+const DEMO = { usuario: 'visitante', senha: 'demo1234' };
+
 export default function Login({ erroExterno, limparErroExterno, onTema }) {
   const [login, setLogin] = useState('');
   const [senha, setSenha] = useState('');
@@ -31,6 +34,15 @@ export default function Login({ erroExterno, limparErroExterno, onTema }) {
 
   return (
     <section className="login-wrap">
+      <aside className="demo-conta" aria-label="Conta de teste">
+        <strong>Conta de teste</strong>
+        <span>Usuário: <code>{DEMO.usuario}</code></span>
+        <span>Senha: <code>{DEMO.senha}</code></span>
+        <button type="button" className="btn btn-ghost btn-sm"
+          onClick={() => { setLogin(DEMO.usuario); setSenha(DEMO.senha); setErro(''); }}>
+          Preencher
+        </button>
+      </aside>
       <form className="card login" autoComplete="off" onSubmit={entrar}>
         <div className="brand brand-lg"><img className="brand-logo" src="/icon.svg" alt="" width="44" height="44" /><span>PocketSell<small className="brand-sub">Estoques &amp; Vendas</small></span></div>
         <p className="muted">Entre com seu usuário para abrir as telas do seu perfil.</p>
